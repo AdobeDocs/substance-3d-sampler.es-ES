@@ -2,9 +2,9 @@
 description: Consulte las notas de la versión 6.1 de Substance 3D Sampler para obtener más información sobre las nuevas funciones, mejoras y mejoras del flujo de trabajo.
 title: Versión 6.1
 hold: true
-source-git-commit: 99bb504f8dd5c485bf0d208a85cc3825d186c55f
+source-git-commit: c2edde227b7c2220f21c20e865f5d8291c3b7a62
 workflow-type: tm+mt
-source-wordcount: '1167'
+source-wordcount: '1406'
 ht-degree: 0%
 ---
 
@@ -40,9 +40,12 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 
 ## Añadido
 
+* &lbrack;Vista 3D&rbrack; Actualización de mallas integradas con versiones subdivididas
 * &lbrack;Aplicación&rbrack; Nueva forma de notificar advertencias de requisitos mínimos de hardware
 * &lbrack;Captis&rbrack; Añada una opción para elegir entre 4 y 8 ángulos de polarización
+* &lbrack;Captis&rbrack; Detectar dispositivos Captis desconectados
 * &lbrack;Captis&rbrack; Nueva acción rápida Captis
+* &lbrack;Contenido&rbrack; Actualizar el recurso de inicio Bordado y los recursos de malla
 * &lbrack;Exportar&rbrack; Informar correctamente de errores de exportación al usuario
 * &lbrack;Exportar&rbrack; Actualizar el ajuste preestablecido de exportación de Unreal Engine 4 (denominado Unreal Engine 5)
 * &lbrack;Rendimiento&rbrack; La creación de activos desde el archivo ahora es asincrónica
@@ -58,19 +61,27 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 ## Fijo
 
 * &lbrack;Vista 3D&rbrack; Fijar Desplazamiento de UV y rotación inmediata, eliminar la escala normal para el OpenPBR
+* &lbrack;Vista 3D&rbrack; Corrección del procesamiento de la ventana gráfica de Hydra en Linux
 * &lbrack;Vista 3D&rbrack; Evite un bloqueo asegurándose de que no se realice ninguna edición del escenario mientras se elimina la ventana gráfica
 * &lbrack;Vista 3D&rbrack; Quitar correctamente la información del desplazamiento (height) al cambiar el recurso mostrado
 * &lbrack;Vista 3D&rbrack; Actualización correcta del documento al eliminar malla
+* &lbrack;Análisis&rbrack; Evitar bloqueos cuando el SDK de Analytics no se inicializa
 * &lbrack;Aplicación&rbrack; Garantizar que la superficie siga activa al calcular la información de depuración del filtro dinámico
 * &lbrack;Aplicación&rbrack; Corregir bloqueo al salir de Escena
 * &lbrack;Aplicación&rbrack; Corregir posibles bloqueos al eliminar un recurso mientras el servicio de base de datos de recursos se cierra
-* &lbrack;Aplicación&rbrack; Hacer seguro el subproceso de información de depuración de caché para evitar un bloqueo
+* &lbrack;Aplicación&rbrack; Corregir la duración del productor y del recurso de cierre de Eclair
+* &lbrack;Aplicación&rbrack; Endurecer Qt y rutas de cierre de aplicaciones
+* &lbrack;Aplicación&rbrack; Mejorar la detección por debajo de las especificaciones mínimas con márgenes de seguridad de RAM y VRAM
+* &lbrack;Aplicación&rbrack; Mantener el procesador por lotes activo mientras se completan las solicitudes de caché pendientes
+* &lbrack;Aplicación&rbrack; Evitar bloqueos causados por el acceso simultáneo al framework del Substance
 * &lbrack;Aplicación&rbrack; Evitar un bloqueo probando que el nodo no es nulo antes de acceder a él
 * &lbrack;Aplicación&rbrack; Evitar un bloqueo causado por el acceso al primer elemento de un vector vacío
 * &lbrack;Aplicación&rbrack; Evitar un bloqueo en invalidateVisibleIfs
 * &lbrack;Aplicación&rbrack; Evitar un bloqueo al crear recursos mientras el servicio de base de datos está cerrado
 * &lbrack;Aplicación&rbrack; Evitar condiciones de carrera al salir
+* &lbrack;Aplicación&rbrack; Hacer seguro el subproceso de información de depuración de caché para evitar un bloqueo
 * &lbrack;Assets&rbrack; Asegurarse de que los recursos estén correctamente protegidos tras el bloqueo correcto
+* &lbrack;Assets&rbrack; Actualizar modelos de colección de árbol en el subproceso principal
 * &lbrack;Captis&rbrack; Error con valor de intensidad en modo manual
 * &lbrack;Captis&rbrack; Impedir que el usuario seleccione una zona más grande de lo que permite el motor
 * &lbrack;Configuración de canal&rbrack; Doble aparición de SpecularColor en ASM
@@ -96,9 +107,14 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 * &lbrack;Capas&rbrack; Bloqueo al acoplar un sello de Clonar sobre algo
 * &lbrack;Capas&rbrack; Al insertar un generador directamente en la pila, ahora se definen correctamente los ajustes y el nombre del nodo
 * &lbrack;Capas&rbrack; Al insertar un generador con Rellenar correctamente, se muestra la textura en el selector
+* &lbrack;Capas&rbrack; Evitar un bloqueo al cambiar el destino de un relleno mientras se dibuja
+* &lbrack;Capas&rbrack; Actualización del panel Propiedades al cambiar de material en un proyecto
 * &lbrack;Localización&rbrack; Corrección del cumplimiento del conjunto de caracteres chino en GB18030
+* &lbrack;Tamaño físico&rbrack; Deshabilitar escala física cuando el tamaño físico está deshabilitado
+* &lbrack;Tamaño físico&rbrack; Mantenga el tamaño físico y el tamaño de entrada editables mientras rellena
 * &lbrack;Proyecto&rbrack; Bloqueo al guardar después de pintar en un sello de Clonar
 * &lbrack;Proyecto&rbrack; Asegurarse de que los nombres de sesión y proyecto se guardan realmente
+* &lbrack;Proyecto&rbrack; Mantener el proyecto marcado como modificado cuando se realicen ediciones durante una operación de guardar
 * &lbrack;Proyecto&rbrack; Evitar un bloqueo al guardar un árbol
 * &lbrack;Proyecto&rbrack; Ha vuelto a restaurarse un proyecto dañado de la base de datos
 * &lbrack;Acciones rápidas&rbrack; Mostrar la selección de imagen emergente cuando no hay ninguna imagen en la pila
@@ -109,10 +125,13 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 * &lbrack;Procesando&rbrack; Corregir combineNormalAndHeight para materiales de ASM
 * &lbrack;Procesando&rbrack; Corrección de los usos de las texturas mostrables con Vulkan
 * &lbrack;Procesando&rbrack; Marcar el árbol como sucio cuando se cambia la salida de uso único
+* &lbrack;Procesando&rbrack; Conservación de los valores de material y ajustes de procesamiento al cambiar mallas
 * &lbrack;Procesando&rbrack; Utilice la estructura de referencia correcta para calcular los nodos de árbol que se van a calcular
+* &lbrack;Secuencias de comandos&rbrack; Aplicación del parámetro de segmentación de textura en render_scene
 * &lbrack;Secuencias de comandos&rbrack; No se detenga si se produce un error durante una exportación
 * &lbrack;Secuencias de comandos&rbrack; Asegúrese de que import_images() devuelve la capa importada
 * &lbrack;Secuencias de comandos&rbrack; La configuración de un ajuste de imagen en una referencia de recurso de imagen falla
+* &lbrack;Secuencias de comandos&rbrack; Mostrar errores de script Python en el panel Registros
 * &lbrack;Secuencias de comandos&rbrack; get_filters() no devuelve filtros dinámicos
 * &lbrack;Miniatura&rbrack; Corrección de posibles bloqueos al generar miniaturas
 * &lbrack;Miniatura&rbrack; Vuelva a crear el generador de miniaturas cuando cambie el diseño
@@ -123,7 +142,9 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 * &lbrack;UI&rbrack; Corregir márgenes emergentes de exportación
 * &lbrack;UI&rbrack; Fijar tamaño del título de sección
 * &lbrack;UI&rbrack; Corregir error tipográfico en una cadena
+* &lbrack;UI&rbrack; Corrección del desplazamiento de paneles a las pantallas secundarias de la izquierda
 * &lbrack;UI&rbrack; El cuadro de diálogo del archivo Linux ahora utiliza el plugin GTK
+* &lbrack;UI&rbrack; Evitar que los chasquidos pasen a través del descriptor de acceso rápido
 * &lbrack;UI&rbrack; Evitar el bloqueo al mostrar un emoji
 * &lbrack;UI&rbrack; Cambie el nombre de los archivos .ssa por &quot;Archivo de Adobe Substance 3D Sampler&quot; (sin versión ni versión beta)
 * &lbrack;UI&rbrack; Restaurar la desaceleración parpadeante al utilizar el ratón
