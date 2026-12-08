@@ -1,8 +1,8 @@
 ---
 description: Consulte las notas de la versión 6.1 de Substance 3D Sampler para obtener más información sobre las nuevas funciones, mejoras y mejoras del flujo de trabajo.
 title: Versión 6.1
-hold: true
-source-git-commit: c2edde227b7c2220f21c20e865f5d8291c3b7a62
+hold: false
+source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
 workflow-type: tm+mt
 source-wordcount: '1406'
 ht-degree: 0%
@@ -36,7 +36,7 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 
 ## Notas de la versión 6.1
 
-*(Lanzado: 19 de noviembre de 2026)*
+*(Lanzado: 08 de diciembre de 2026)*
 
 ## Añadido
 
