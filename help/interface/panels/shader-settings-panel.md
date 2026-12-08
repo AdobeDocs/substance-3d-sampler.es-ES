@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-sampler/interface/panels/shader-settings-panel.html"
+helpx_url: "https://helpx.adobe.com/es/substance-3d-sampler/interface/panels/shader-settings-panel.html"
 breadcrumb-title: ""
 description: Aprenda a utilizar el panel Ajustes de Sombreador en Substance 3D Sampler para configurar las propiedades del sombreador de material y las opciones de procesamiento.
 helpx_creative_field: ""
