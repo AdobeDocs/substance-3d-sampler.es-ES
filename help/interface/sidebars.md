@@ -2,8 +2,8 @@
 helpx_url: "https://helpx.adobe.com/es/substance-3d-sampler/interface/sidebars.html"
 description: Obtenga más información sobre las barras laterales izquierda y derecha en la interfaz de Substance 3D Sampler para navegar por herramientas, paneles y funciones de la aplicación.
 title: Barras laterales
-hold: true
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '358'
 ht-degree: 5%

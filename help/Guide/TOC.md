@@ -2,10 +2,10 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+source-git-commit: 9baddda65ee90de68988da12b39d7fae21280731
 workflow-type: tm+mt
-source-wordcount: '641'
-ht-degree: 14%
+source-wordcount: '653'
+ht-degree: 15%
 ---
 
 # Substance 3D Sampler {#using}
@@ -56,6 +56,8 @@ ht-degree: 14%
     + [Panel Exportar](/help/interface/panels/share-panel.md)
     + [Panel tamaño físico](/help/interface/panels/physical-size-panel.md)
     + [Panel Parámetros expuestos](/help/interface/panels/exposed-parameters-panel.md)
+    + [Ajustes preestablecidos de material](/help/interface/panels/material-presets.md)
+    + [Panel Ajustes de sombreador](/help/interface/panels/shader-settings-panel.md)
   + Herramientas y widgets{#tools-and-widgets}
     + [Descripción general de herramientas y widgets](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [Reguladores](/help/interface/tools-and-widgets/sliders.md)
@@ -174,6 +176,9 @@ ht-degree: 14%
   + [Usar como mapa de bits](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe Standard Material](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
+  + [Usar como mapa de bits](/help/features-and-workflows/base-material.md)
+  + [Flujos de trabajo generativos](/help/features-and-workflows/generative-workflows.md)
+  + [Modo de rendimiento](/help/features-and-workflows/performance-mode.md)
   + Materiales avanzados{#advanced-materials}
     + [Crea materiales avanzados](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
