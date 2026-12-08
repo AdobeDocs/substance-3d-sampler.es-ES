@@ -1,16 +1,14 @@
 ---
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Aprende a usar el Material base en Sampler, un gran punto de partida para la edición eficiente de materiales.
-title: Usar como mapa de bits
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 0f989901713dd30f8f936de2445caf5dc70a9225
+title: Material base
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
-source-wordcount: '574'
+source-wordcount: '573'
 ht-degree: 4%
-
 ---
-
 
 # Material de base
 
@@ -83,7 +81,7 @@ Los valores uniformes son ideales para:
 Si ya tienes mapas de textura, puedes **invalidar cualquier valor uniforme** habilitando su **entrada de mapa personalizado**.
 
 * Alternar la opción de asignación personalizada para el parámetro
-* Conecta la textura existente
+* Conecta tu textura existente
 * El mapa reemplaza completamente el valor uniforme
 
 ## Ajustes preestablecidos
