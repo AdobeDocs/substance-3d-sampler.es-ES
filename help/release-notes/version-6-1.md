@@ -2,9 +2,9 @@
 description: Consulte las notas de la versión 6.1 de Substance 3D Sampler para obtener más información sobre las nuevas funciones, mejoras y mejoras del flujo de trabajo.
 title: Versión 6.1
 hold: false
-source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
+source-git-commit: 5d4bac88a555a8d46d2480d1d835e116c28645f4
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1424'
 ht-degree: 0%
 ---
 
@@ -34,11 +34,20 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 
 ![](../assets/v6.1/6_1-Checked.png)
 
+## Notas de la versión 6.1.1
+
+*(Lanzado: 15 de diciembre de 2026)*
+
+**Corregido:**
+
+* [Vista 3D] Reparar mallas integradas
+* [Aplicación] Corrija la exportación de sbsar
+
 ## Notas de la versión 6.1
 
 *(Lanzado: 08 de diciembre de 2026)*
 
-## Añadido
+**Agregado**
 
 * &lbrack;Vista 3D&rbrack; Actualización de mallas integradas con versiones subdivididas
 * &lbrack;Aplicación&rbrack; Nueva forma de notificar advertencias de requisitos mínimos de hardware
@@ -58,7 +67,7 @@ Más información [*aquí*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 * &lbrack;UI&rbrack; Accesos directos a herramientas de la barra de navegación izquierda (ecualizar, recortar, segmentar, transformar, reparar, color, ...)
 * &lbrack;UI&rbrack; Actualice qt-spectre para obtener los iconos más recientes
 
-## Fijo
+**Corregido**
 
 * &lbrack;Vista 3D&rbrack; Fijar Desplazamiento de UV y rotación inmediata, eliminar la escala normal para el OpenPBR
 * &lbrack;Vista 3D&rbrack; Corrección del procesamiento de la ventana gráfica de Hydra en Linux

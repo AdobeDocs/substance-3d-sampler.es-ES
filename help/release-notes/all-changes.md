@@ -6,9 +6,9 @@ helpx_description: Sampler > Release Notes > All Changes
 title: Todos los cambios
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
+source-git-commit: 5d4bac88a555a8d46d2480d1d835e116c28645f4
 workflow-type: tm+mt
-source-wordcount: '26210'
+source-wordcount: '26232'
 ht-degree: 0%
 ---
 
@@ -17,6 +17,15 @@ ht-degree: 0%
 Esta página reagrupa todos los cambios que se han producido en Substance 3D Sampler, desde las nuevas funciones hasta las correcciones de errores.
 
 ## Versión 6
+
+## Notas de la versión 6.1.1
+
+*(Lanzado: 15 de diciembre de 2026)*
+
+**Corregido:**
+
+* &lbrack;Vista 3D&rbrack; Corrección de mallas incorporadas
+* &lbrack;Aplicación&rbrack; Corregir exportación sbsar
 
 ## Notas de la versión 6.1
 
